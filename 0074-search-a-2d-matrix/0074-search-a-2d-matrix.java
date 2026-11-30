@@ -16,10 +16,10 @@ class Solution {
 
             if (matrix[row][col] == target) {
                 return true;
-            } 
+            }
             else if (matrix[row][col] < target) {
                 start = mid + 1;
-            } 
+            }
             else {
                 end = mid - 1;
             }
