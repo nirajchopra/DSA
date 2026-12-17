@@ -1,17 +1,52 @@
 class Solution {
     public int majorityElement(int[] nums) {
+        // int n = nums.length;
+        // Map<Integer, Integer> map = new HashMap<>();
+
+        // for (int num : nums) {
+        //     map.put(num, map.getOrDefault(num, 0) + 1);
+
+        //     if (map.get(num) > n / 2) {
+        //         return num;
+        //     }
+        // }
+
+        // return -1;
+
+
+        // int n = nums.length;
+
+        // for(int val : nums){
+        //     int freq = 0;
+
+        //     for(int element : nums){
+        //         if(element == val){
+        //             freq++;
+        //         }
+        //     }
+
+        //     if(freq > n/2){
+        //         return val;
+        //     }
+        // }
+        // return -1;
+
+        Arrays.sort(nums);
         int n = nums.length;
-        Map<Integer, Integer> map = new HashMap<>();
+        int freq = 1, ans = nums[0];
+        for(int i=1; i<n; i++){
+            if(nums[i] == nums[i-1]){
+                freq++;
+            } else {
+                freq = 1;
+                ans = nums[i];
+            }
 
-        for (int num : nums) {
-            map.put(num, map.getOrDefault(num, 0) + 1);
-
-            if (map.get(num) > n / 2) {
-                return num;
+            if(freq  > n/2){
+                return ans;
             }
         }
-
-        return -1;
+        return ans;
 
     }
 }
