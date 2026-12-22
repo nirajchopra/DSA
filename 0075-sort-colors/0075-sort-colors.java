@@ -1,30 +1,26 @@
 class Solution {
     public void sortColors(int[] arr) {
         int n = arr.length;
+        int mid = 0 ;
+        int high = n - 1;
+        int low = 0;
 
-		for (int i = 0; i < n - 1; i++) {
-			boolean swapped = false;
-
-			for (int j = 0; j < n - 1 - i; j++) {
-
-				if (arr[j] > arr[j + 1]) {
-					int temp = arr[j];
-					arr[j] = arr[j + 1];
-					arr[j + 1] = temp;
-
-					swapped = true;
-				}
-			}
-
-			if (!swapped) {
-				break;
-			}
-		}
-
-		System.out.print("Sorted Array: ");
-		for (int num : arr) {
-			System.out.print(num + " ");
-		}
+        while(mid <= high){
+            if(arr[mid] == 0){
+                int temp = arr[mid];
+                arr[mid] = arr[low];
+                arr[low] = temp;
+                mid++;
+                low++;
+            } else if(arr[mid] == 1){
+                mid++;
+            } else {
+                int temp = arr[mid];
+                arr[mid] = arr[high];
+                arr[high] = temp;
+                high--;
+            }
+        }
     }
 }
 
