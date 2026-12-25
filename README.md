@@ -190,6 +190,7 @@
 | [0441-arranging-coins](https://github.com/nirajchopra/DSA/tree/main/0441-arranging-coins/) | Easy |
 | [0509-fibonacci-number](https://github.com/nirajchopra/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0670-maximum-swap](https://github.com/nirajchopra/DSA/tree/main/0670-maximum-swap/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/nirajchopra/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0754-reach-a-number](https://github.com/nirajchopra/DSA/tree/main/0754-reach-a-number/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/nirajchopra/DSA/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/nirajchopra/DSA/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
@@ -276,6 +277,7 @@
 | [0029-divide-two-integers](https://github.com/nirajchopra/DSA/tree/main/0029-divide-two-integers/) | Medium |
 | [0231-power-of-two](https://github.com/nirajchopra/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/nirajchopra/DSA/tree/main/0268-missing-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/nirajchopra/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -460,4 +462,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0796-rotate-string](https://github.com/nirajchopra/DSA/tree/main/0796-rotate-string/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/nirajchopra/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/nirajchopra/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
