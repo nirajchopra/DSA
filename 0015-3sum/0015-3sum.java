@@ -37,12 +37,6 @@ public class Solution {
 
         return result;
     }
-
-    // public static void main(String[] args) {
-    //     int[] nums = { -1, 0, 1, 2, -1, -4 };
-    //     List<List<Integer>> triplets = threeSum(nums);
-    //     System.out.println(triplets);
-    // }
 }
 
 // Synced seamlessly with LeetHub Pro
