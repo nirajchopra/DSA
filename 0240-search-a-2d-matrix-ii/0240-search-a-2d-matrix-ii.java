@@ -1,19 +1,40 @@
 class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {
-        for (int i = 0; i < matrix.length; i++) {
+        //BinarySearch
 
-			for (int j = 0; j < matrix[i].length; j++) {
+        int m = matrix.length;
+        int n = matrix[0].length;
 
-				if (matrix[i][j] == target) {
-					return true;
-				}
-			}
-		}
+        int row = 0;
+        int col = n - 1;
 
-		return false;
+        // Start from top-right corner
+        while (row < m && col >= 0) {
+
+            if (matrix[row][col] == target) {
+                return true;
+            }
+            else if (matrix[row][col] > target) {
+                col--;
+            }
+            else {
+                row++;
+            }
+        }
+
+        return false;
+
+        // //BruteForce
+        // for (int i = 0; i < matrix.length; i++) {
+
+        //     for (int j = 0; j < matrix[i].length; j++) {
+
+        //         if (matrix[i][j] == target) {
+        //             return true;
+        //         }
+        //     }
+        // }
+
+        // return false;
     }
 }
-
-// Synced seamlessly with LeetHub Pro
-// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
-// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
